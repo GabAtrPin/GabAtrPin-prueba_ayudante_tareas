@@ -1,22 +1,30 @@
 ## Introducción
-
-En este apartado se espera que escribas una breve introducción a la pregunta, explicando de qué se trata a grandes rasgos. También puedes incluir un pequeño 'lore' asociado a la pregunta.
-
+Esta es una pregunta enfocada en manejo de strings y archivos; la nasa se ha dado cuneta que los estudiantes de pregrado son mano de obra muy barat y facíl de sobreecplotar, por lo que se le ocurrió recurrir a este recurso abudante del DCC cuando se les cayó DS9.
 ## Objetivo
+Siempre se espera que el código entregado no tenga errors que impidan su funcionaimento; es decir, que no se caíga en ningun momento.
 
-Acá se debe explicar que hay que hacer en la pregunta, si un alumno leyese este apartado debería poder realizar un código que entregue el mismo output que el código solución a partir de un input dado. Es importante que no se den instrucciones tan explícitas, solo lo esencial para poder desarrollar la pregunta. Es muy importante que los alumnos tengan que idear por su cuenta como llegar a una solución al problema.
+### Parte 1
+Se dará data en una matriz mediante un archivo (se pasa el nombre del archivo que siempre termina en .txt) o una string separada por coma (,) y punto y coma (;) para demarcar columnas y filas. Esta data se debe mostrar en la consola usando prints, junto a el nombre del archivo (si tiene) o el tamaño de la matriz (si no tiene)
+
+### Parte 2
+Se pide que se altére celdas dadas, de acorde con las siguientes reglas:
+1) si la celda dice "Data corrupted" se debe cambiar por un "#" 
+2) si la data es un numero del 0-9 se debe cambiar por el número; "uno" -> 1
 
 ## Ejemplo
-
-Acá se debe poner un ejemplo de input y el output esperado para dicho input, junto con una breve explicación de por qué se llega a ese output.
-
 #### Input
-```py
-
+```py code.py
+cero,cero,cero;uno,1,1;Data corrupted,Data corrupted,dos
 ```
 
 #### Output
 ```
+3x3
+000
+111
+##2
 
 ```
 **Explicación:** 
+primero sale el tamaño de la matriz (3x3)
+y despues la matriz, con los numero cambiado por numeros, y el "Data corrupted" por un gato
